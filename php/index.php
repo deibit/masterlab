@@ -1,4 +1,4 @@
-<?php session_start(); ?>
+<?php require_once __DIR__ . '/session.php'; ?>
 <? include("db.php"); ?>
 <? include("header.php"); ?>
 
